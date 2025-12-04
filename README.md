@@ -1,1 +1,1 @@
-# lane_detection_using_resnet18
+It is lane detection using ResNet18. Dataset is synthetically created in CARLA simulator. You need Carla v0.9.14(UE4) and python v3.12
